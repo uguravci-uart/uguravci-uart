@@ -1,0 +1,12 @@
+node_modules
+.ds_store
+.env
+.env.*
+!.env.example
+.svelte-kit
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+build
+.vercel
+.output
